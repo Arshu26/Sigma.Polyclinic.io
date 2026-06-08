@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>सिग्मा पॉलीक्लिनिक | सरायमीर, आज़मगढ़</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f5f7fa;
+color:#333;
+line-height:1.6;
+}
+
+header{
+background:#0b5e3c;
+color:white;
+padding:15px 30px;
+position:sticky;
+top:0;
+z-index:1000;
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.logo img{
+width:70px;
+height:70px;
+border-radius:50%;
+background:white;
+}
+
+.logo h2{
+font-size:24px;
+}
+
+nav ul{
+list-style:none;
+display:flex;
+gap:20px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#ffd700;
+}
+
+section{
+padding:70px 20px;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+.hero{
+background:linear-gradient(rgba(11,94,60,.9), rgba(11,94,60,.9));
+color:white;
+text-align:center;
+padding:100px 20px;
+}
+
+.hero img{
+width:180px;
+height:180px;
+border-radius:50%;
+background:white;
+padding:10px;
+margin-bottom:20px;
+}
+
+.hero h1{
+font-size:42px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:20px;
+}
+
+.btn{
+display:inline-block;
+padding:12px 25px;
+background:#ffd700;
+color:black;
+text-decoration:none;
+font-weight:bold;
+border-radius:5px;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:40px;
+color:#0b5e3c;
+font-size:34px;
+}
+
+.about-box,
+.contact-box{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+.card h3{
+color:#0b5e3c;
+margin-bottom:10px;
+}
+
+.card p{
+margin-bottom:8px;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:15px;
+}
+
+.service{
+background:white;
+padding:15px;
+border-left:5px solid #0b5e3c;
+box-shadow:0 2px 8px rgba(0,0,0,.08);
+}
+
+form input,
+form textarea{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+form button{
+background:#0b5e3c;
+color:white;
+border:none;
+padding:12px 25px;
+border-radius:5px;
+cursor:pointer;
+}
+
+footer{
+background:#0b5e3c;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+.whatsapp{
+position:fixed;
+right:20px;
+bottom:20px;
+background:#25D366;
+color:white;
+padding:15px;
+border-radius:50%;
+text-decoration:none;
+font-size:24px;
+}
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+}
+
+nav ul{
+flex-direction:column;
+text-align:center;
+margin-top:15px;
+}
+
+.hero h1{
+font-size:30px;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+
+<div class="logo">
+
+<!-- Replace with your logo path -->
+<img src="sigma-logo.jpeg" alt="Sigma Logo">
+
+<div>
+<h2>सिग्मा पॉलीक्लिनिक</h2>
+<p>सरायमीर, आज़मगढ़</p>
+</div>
+
+</div>
+
+<nav>
+<ul>
+<li><a href="#home">होम</a></li>
+<li><a href="#about">हमारे बारे में</a></li>
+<li><a href="#doctors">डॉक्टर</a></li>
+<li><a href="#services">सेवाएँ</a></li>
+<li><a href="#contact">संपर्क</a></li>
+</ul>
+</nav>
+
+</header>
+
+<section id="home" class="hero">
+
+<img src="sigma-logo.jpeg" alt="Sigma Logo">
+
+<h1>सिग्मा पॉलीक्लिनिक</h1>
+
+<p>उत्तम चिकित्सा • सच्ची सेवा • बेहतर जीवन</p>
+
+<p>विशेषज्ञ डॉक्टरों की पूरी टीम के साथ आपकी सेवा में</p>
+
+<a href="tel:6306767900" class="btn">
+📞 अपॉइंटमेंट हेतु कॉल करें
+</a>
+
+</section>
+
+<section id="about">
+
+<div class="container">
+
+<h2 class="section-title">हमारे बारे में</h2>
+
+<div class="about-box">
+
+<p>
+सिग्मा पॉलीक्लिनिक सरायमीर एवं आसपास के क्षेत्रों के मरीजों को
+उच्च गुणवत्ता वाली चिकित्सा सेवाएँ प्रदान करने के उद्देश्य से स्थापित किया गया है।
+</p>
+
+<br>
+
+<h3>हमारा उद्देश्य</h3>
+
+<p>
+गुणवत्तापूर्ण स्वास्थ्य सेवाएँ, सटीक निदान एवं मरीजों की बेहतर देखभाल।
+</p>
+
+<br>
+
+<h3>हमारी विशेषताएँ</h3>
+
+<ul>
+<li>विशेषज्ञ डॉक्टरों की टीम</li>
+<li>आधुनिक चिकित्सा सुविधाएँ</li>
+<li>किफायती उपचार</li>
+<li>रोगी केंद्रित सेवा</li>
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="doctors">
+
+<div class="container">
+
+<h2 class="section-title">हमारे डॉक्टर</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>डॉ. इरम फिरदोस</h3>
+<p>स्त्री एवं प्रसूति रोग विशेषज्ञ</p>
+<p>MBBS, MS (Obs & Gynae)</p>
+<p>OPD: बुधवार एवं शनिवार</p>
+<p>2:00 PM – 5:00 PM</p>
+</div>
+
+<div class="card">
+<h3>डॉ. एम. आसिफ</h3>
+<p>मानसिक रोग विशेषज्ञ</p>
+<p>MBBS, MD (Psychiatry)</p>
+<p>AIIMS, New Delhi</p>
+<p>OPD: हर महीने के दूसरे एवं चौथे रविवार</p>
+<p>10:00 AM – 2:00 PM</p>
+</div>
+
+<div class="card">
+<h3>डॉ. ए. एच. खान</h3>
+<p>यूरोलॉजिस्ट</p>
+<p>प्रत्येक रविवार</p>
+<p>3:00 PM – 6:00 PM</p>
+</div>
+
+<div class="card">
+<h3>डॉ. अबू फैसल खान</h3>
+<p>ऑर्थोपेडिक सर्जन</p>
+<p>DNB (Ortho)</p>
+<p>प्रत्येक गुरुवार</p>
+<p>3:00 PM – 5:00 PM</p>
+
+</div>
+
+<div class="card">
+<h3>डॉ. क्यू. ए. इरफान</h3>
+<p>कैंसर सर्जन</p>
+<p>M.Ch (Onco)</p>
+<p>प्रत्येक रविवार</p>
+<p>3:00 PM – 5:00 PM</p>
+</div>
+
+<div class="card">
+<h3>डॉ. अल्ताफ अहमद</h3>
+<p>शिशु एवं नवजात रोग विशेषज्ञ</p>
+<p>MD (Paediatrics)</p>
+<p>प्रत्येक रविवार</p>
+<p>2:00PM – 5:00 PM</p>
+</div>
+
+<div class="card">
+<h3>डॉ. एम. अफीक खान</h3>
+<p>जनरल फिजिशियन</p>
+<p>प्रतिदिन 9 AM – 2 PM</p>
+</div>
+
+<div class="card">
+<h3>डॉ. एस. एम. खान</h3>
+<p>जनरल फिजिशियन</p>
+<p>प्रतिदिन 2 PM – 8 PM</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="services">
+
+<div class="container">
+
+<h2 class="section-title">हमारी सेवाएँ</h2>
+
+<div class="services">
+
+<div class="service">स्त्री एवं प्रसूति रोग उपचार</div>
+<div class="service">गर्भावस्था एवं मातृत्व देखभाल</div>
+<div class="service">मानसिक रोग एवं डिप्रेशन उपचार</div>
+<div class="service">नशा मुक्ति परामर्श</div>
+<div class="service">किडनी स्टोन उपचार</div>
+<div class="service">प्रोस्टेट उपचार</div>
+<div class="service">हड्डी एवं जोड़ रोग उपचार</div>
+<div class="service">जनरल एवं कैंसर सर्जरी</div>
+<div class="service">अपेंडिक्स एवं हर्निया उपचार</div>
+<div class="service">शिशु रोग एवं टीकाकरण</div>
+<div class="service">डायबिटीज एवं सामान्य रोग उपचार</div>
+<div class="service">सभी प्रकार की जाँच सुविधाएँ</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<div class="container">
+
+<h2 class="section-title">संपर्क करें</h2>
+
+<div class="contact-box">
+
+<p>
+📍 मदरसा बैतुल उलूम के सामने, सरायमीर, आज़मगढ़
+</p>
+
+<br>
+
+<p>
+📞 6306767900
+</p>
+
+<br>
+
+<form>
+<input type="text" placeholder="आपका नाम">
+
+<input type="tel" placeholder="मोबाइल नंबर">
+
+<input type="email" placeholder="ईमेल">
+
+<textarea rows="5" placeholder="संदेश"></textarea>
+
+<button type="submit">
+अपॉइंटमेंट भेजें
+</button>
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 Sigma Polyclinic, Saraimir (Azamgarh)
+</p>
+
+<p>
+आपका स्वास्थ्य, हमारी जिम्मेदारी
+</p>
+
+</footer>
+
+<a class="whatsapp"
+href="https://wa.me/916306767900"
+target="_blank">
+💬
+</a>
+
+</body>
+</html>
+
